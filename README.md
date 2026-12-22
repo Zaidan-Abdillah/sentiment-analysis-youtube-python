@@ -22,10 +22,7 @@ This project analyzes 1,500 top comments from five beginner Python tutorial vide
 4. Filter comments using whole-word matching for seven keywords: error, confused, hard, stuck, difficult, problem, lost.
 5. Count keyword frequencies.
 
-## How to Run
-Open the notebook in Google Colab using the badge above, then run the cells sequentially.
-
 ## Author
 Ahmad Zaidan Abdillah  
 SMA Negeri 17 Makassar  
-Independent Research, December 2026
+Independent Research, 22 December 2026
