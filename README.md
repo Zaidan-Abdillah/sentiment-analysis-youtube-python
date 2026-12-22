@@ -13,11 +13,11 @@ This project analyzes 1,500 top comments from five beginner Python tutorial vide
 ## Data
 - `sentiment_analysis_results.csv`: All 1,500 comments with sentiment labels.
 - `filtered_comments.csv`: 52 comments containing difficulty-related keywords.
-- `sentiment_analysis_youtube_python.ipynb`: Full Python code (Google Colab).
+- `sentiment_analysis_youtube_python.ipynb`: Full Python code using Google Colab.
 
 ## Method
 1. Collect top comments from five Python tutorial videos using `youtube-comment-downloader`.
-2. Clean text by removing URLs (preserving capitalization, punctuation, and emojis for VADER).
+2. Clean text by removing URLs (keeping capitalization, punctuation, and emojis for VADER).
 3. Classify sentiment using VADER compound score thresholds: ≥ 0.05 positive, ≤ -0.05 negative, otherwise neutral.
 4. Filter comments using whole-word matching for seven keywords: error, confused, hard, stuck, difficult, problem, lost.
 5. Count keyword frequencies.
