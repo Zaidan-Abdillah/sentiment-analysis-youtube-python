@@ -3,7 +3,7 @@
 Independent research: sentiment and difficulty-keyword analysis of YouTube Python tutorial comments using VADER.
 
 ## Overview
-This project analyzes 1,500 top comments from five beginner Python tutorial videos on YouTube. It uses VADER for sentiment classification and whole-word keyword matching to identify terms related to learning difficulties.
+This project analyzes 1,500 top comments from five Python tutorial videos on YouTube. It uses VADER for sentiment classification and whole-word keyword matching to identify terms related to learning difficulties.
 
 ## Key Results
 - Sentiment distribution: 64.73% Positive, 27.20% Neutral, 8.07% Negative.
